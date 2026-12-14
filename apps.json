@@ -10,40 +10,11 @@
         "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/org.localsend.localsend_app/screenshot_1.png",
         "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/org.localsend.localsend_app/screenshot_2.png"
       ],
-      "releases": {
-        "arm64-v8a": {
-          "version": "1.19.1",
-          "versionCode": 663,
-          "versionDate": "2026-12-12",
-          "sizeBytes": 46890169,
-          "sha256": "9e392521bab55d38a893b506da66700a5712b874fea63182932ed0b8aa8ccf2d",
-          "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk"
-        },
-          "armeabi-v7a": {
-          "version": "1.19.1",
-          "versionCode": 662,
-          "versionDate": "2026-12-12",
-          "sizeBytes": 39654267,
-          "sha256": "a58b36731b6a93b33c25519dfc3843b30a6c84ea49c0867f4fbfde759e122354",
-          "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm32v7.apk"
-        },
-        "x86_64": {
-          "version": "1.19.1",
-          "versionCode": 66,
-          "versionDate": "2026-12-12",
-          "sizeBytes": 49180014,
-          "sha256": "137205a00e0b4fe73886f6e1e4bbb5d5569786020f042568e0df0a541f69631a",
-          "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-x64.apk"
-        },
-        "universal": {
-          "version": "1.19.1",
-          "versionCode": 66,
-          "versionDate": "2026-12-12",
-          "sizeBytes": 129141027,
-          "sha256": "3ea72a4b691bd0feb576d010541b82300547673e0ac854e6f5d20a906e123060",
-          "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-google-play.apk"
-        }
-      }
+      "version": "1.19.1",
+      "versionDate": "2026-12-12",
+      "sizeBytes": 129141027,
+      "sha256": "3ea72a4b691bd0feb576d010541b82300547673e0ac854e6f5d20a906e123060",
+      "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-google-play.apk"
     }
   ]
 }
