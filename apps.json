@@ -6,7 +6,7 @@
       "description": "LocalSend is a cross-platform app that enables secure communication between devices using a REST API and HTTPS encryption. Unlike other messaging apps that rely on external servers, LocalSend doesn't require an internet connection or third-party servers, making it a fast and reliable solution for local communication.",
       "sourceCodeUrl": "https://github.com/localsend/localsend",
       "iconUrl": "https://raw.githubusercontent.com/localsend/localsend/main/app/android/app/src/main/ic_launcher-playstore.png",
-      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/com.example.notes"
+      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/org.localsend.localsend_app",
       "version": "1.19.1",
       "versionDate": "2026-12-12",
       "sha256": "3ea72a4b691bd0feb576d010541b82300547673e0ac854e6f5d20a906e123060",
