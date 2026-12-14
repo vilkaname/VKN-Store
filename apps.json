@@ -11,8 +11,8 @@
       "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-x64.apk",
       "iconUrl": "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/org.localsend.localsend_app/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/org.localsend.localsend_app/screenshot-1.png",
-        "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/org.localsend.localsend_app/screenshot-2.png"
+        "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/org.localsend.localsend_app/screenshot_1.png",
+        "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/org.localsend.localsend_app/screenshot_2.png"
       ]
     }
   ]
