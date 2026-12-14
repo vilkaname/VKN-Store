@@ -1,1 +1,19 @@
-Заглушка
+{
+  "apps": [
+    {
+      "packageName": "org.localsend.localsend_app",
+      "name": "LocalSend",
+      "description": "LocalSend is a cross-platform app that enables secure communication between devices using a REST API and HTTPS encryption. Unlike other messaging apps that rely on external servers, LocalSend doesn't require an internet connection or third-party servers, making it a fast and reliable solution for local communication.",
+      "version": "1.19.1",
+      "versionDate": "2026-12-12",
+      "sizeBytes": 49180014,
+      "sha256": "137205a00e0b4fe73886f6e1e4bbb5d5569786020f042568e0df0a541f69631a",
+      "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-x64.apk",
+      "iconUrl": "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/org.localsend.localsend_app/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/org.localsend.localsend_app/screenshot-1.png",
+        "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/org.localsend.localsend_app/screenshot-2.png"
+      ]
+    }
+  ]
+}
