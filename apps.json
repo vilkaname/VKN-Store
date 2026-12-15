@@ -68,6 +68,27 @@
           "apkUrl": "https://github.com/FossifyOrg/Phone/releases/download/1.11.1/phone-22-foss-release.apk"
         }
       }
+    },
+    {
+      "packageName": "org.fossify.messages",
+      "name": "Fossify Messages",
+      "description": "Fossify Messenger is your trusted messaging companion, designed to enhance your messaging experience in various ways.",
+      "homepageUrl": "https://www.fossify.org/apps/messages/",
+      "sourceCodeUrl": "https://github.com/FossifyOrg/Messages",
+      "iconUrl": "https://raw.githubusercontent.com/FossifyOrg/Messages/main/app/src/main/ic_launcher-playstore.png",
+      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/org.fossify.messages",
+      "versionDate": "2026-11-21",
+      "changelog": [
+        "Changed",
+        "• Updated translations"
+      ],
+      "releases": {
+        "universal": {
+          "versionCode": 27,
+          "sha256": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
+          "apkUrl": "https://github.com/FossifyOrg/Messages/releases/download/1.10.3/messages-27-foss-release.apk"
+        }
+      }
     }
   ]
 }
