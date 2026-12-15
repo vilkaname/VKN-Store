@@ -89,6 +89,23 @@
           "apkUrl": "https://github.com/FossifyOrg/Messages/releases/download/1.10.3/messages-27-foss-release.apk"
         }
       }
+    },
+    {
+      "packageName": "ru.vk.store",
+      "name": "RuStore",
+      "description": "RuStore — официальный российский магазин приложений для Android, HarmonyOS и ОС Аврора. В каталоге RuStore свыше 110 тысяч программ и игр от разработчиков из 70 стран, включая банковские и государственные приложения. Все приложения в RuStore проходят проверку на безопасность через «Лабораторию Касперского» и ручную модерацию.",
+      "homepageUrl": "https://www.rustore.ru/",
+      "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/RuStore_logo.svg/1280px-RuStore_logo.svg.png",
+      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/ru.vk.store",
+      "versionDate": "2026-12-15",
+      "version": "1.117.1.0",
+      "releases": {
+        "universal": {
+          "versionCode": 1117100,
+          "sha256": "b1c10bf54a6e6e88fa9f5bda96641866d08c0c222c8a262a192c069b43a54533",
+          "apkUrl": "https://static.rustore.ru/rustore-releases/stable/RuStore-mobile-1.117.1.0.apk"
+        }
+      }
     }
   ]
 }
