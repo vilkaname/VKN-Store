@@ -8,7 +8,20 @@
       "sourceCodeUrl": "https://github.com/localsend/localsend",
       "iconUrl": "https://raw.githubusercontent.com/localsend/localsend/main/app/android/app/src/main/ic_launcher-playstore.png",
       "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/org.localsend.localsend_app",
-      "versionDate": "2026-12-12",
+      "versionDate": "2026-12-11",
+      "changelog": [
+        "• feat: show a banner in the receive tab instead of a popup for what's new after an update",
+        "• feat(android): draw a focus ring around the focused control on TV",
+        "• security: verify the saved fingerprint when sending to a favorite device",
+        "• security: limit the size of JSON request bodies to prevent memory exhaustion",
+        "• perf: stop the rotating logo animation when idle, covered or in background",
+        "• fix: show loading indicator while importing a large file selection from Send to or launch arguments",
+        "• fix: keep multicast discovery working on old kernels without SO_REUSEPORT",
+        "• fix: remove dead Ko-fi donate button",
+        "• fix(cli): remove the file of an upload that did not complete",
+        "• fix(android): navigation fixes for TV",
+        "• fix(linux): drag and drop from Dolphin and other portal-based file managers adds no files"
+      ],
       "releases": {
         "arm64-v8a": {
           "versionCode": 663,
@@ -41,6 +54,13 @@
       "iconUrl": "https://raw.githubusercontent.com/FossifyOrg/Phone/main/app/src/main/ic_launcher-playstore.png",
       "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/org.fossify.phone",
       "versionDate": "2026-02-13",
+      "changelog": [
+        "Changed",
+        "• Updated translations",
+        "Fixed",
+        "• Fixed truncated long names in call history",
+        "• Fixed truncated long names on call screen"
+      ],
       "releases": {
         "universal": {
           "versionCode": 22,
