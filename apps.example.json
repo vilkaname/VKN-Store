@@ -1,0 +1,43 @@
+{
+  "apps": [
+    {
+      "packageName": "com.example.notes",
+      "name": "Example Notes",
+      "description": "Простое приложение для заметок.",
+      "homepageUrl": "https://example.com/notes",
+      "sourceCodeUrl": "https://github.com/example/notes",
+      "iconUrl": "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/com.example.notes/icon.png",
+      "version": "1.2.0",
+      "versionDate": "2026-12-14",
+      "changelog": [
+        "• Добавлен поиск по заметкам.",
+        "• Исправлена ошибка сохранения."
+      ],
+      "releases": {
+        "arm64-v8a": {
+          "versionCode": 1200,
+          "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+          "apkUrl": "https://github.com/vilkaname/vkn-store/releases/download/example-notes-v1.2.0/example-notes-arm64-v8a.apk"
+        },
+        "armeabi-v7a": {
+          "versionCode": 1201,
+          "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+          "apkUrl": "https://github.com/vilkaname/vkn-store/releases/download/example-notes-v1.2.0/example-notes-armeabi-v7a.apk"
+        },
+        "x86_64": {
+          "version": "1.2.1",
+          "versionDate": "2026-12-15",
+          "versionCode": 1212,
+          "sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+          "apkUrl": "https://example.com/downloads/notes-1.2.1-x86_64.apk"
+        },
+        "universal": {
+          "versionCode": 1203,
+          "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
+          "apkUrl": "https://github.com/vilkaname/vkn-store/releases/download/example-notes-v1.2.0/example-notes-universal.apk"
+        }
+      },
+      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/com.example.notes"
+    }
+  ]
+}
