@@ -31,6 +31,23 @@
           "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-google-play.apk"
         }
       }
+    },
+    {
+      "packageName": "org.fossify.phone",
+      "name": "Fossify Phone",
+      "description": "Calls, contacts, blocking, and call history. Use call logs, contact shortcuts, number blocking, dialer tools, favorites, and multi-SIM support where Android exposes it.",
+      "homepageUrl": "https://www.fossify.org/apps/phone/",
+      "sourceCodeUrl": "https://github.com/FossifyOrg/Phone",
+      "iconUrl": "https://raw.githubusercontent.com/FossifyOrg/Phone/main/app/src/main/ic_launcher-playstore.png",
+      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/org.fossify.phone",
+      "versionDate": "2026-02-13",
+      "releases": {
+        "universal": {
+          "versionCode": 22,
+          "sha256": "d1ad08467034e5138a6e68f03b6e150f0bb010dfcbf490ff3d2bd4822b755728",
+          "apkUrl": "https://github.com/FossifyOrg/Phone/releases/download/1.11.1/phone-22-foss-release.apk"
+        }
+      }
     }
   ]
 }
