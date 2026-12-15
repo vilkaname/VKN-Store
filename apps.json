@@ -7,18 +7,17 @@
       "homepageUrl": "https://localsend.org/",
       "sourceCodeUrl": "https://github.com/localsend/localsend",
       "iconUrl": "https://raw.githubusercontent.com/localsend/localsend/main/app/android/app/src/main/ic_launcher-playstore.png",
-      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/org.localsend.localsend_app",
       "versionDate": "2026-12-12",
       "releases": {
         "arm64-v8a": {
           "versionCode": 663,
           "sha256": "sha256:9e392521bab55d38a893b506da66700a5712b874fea63182932ed0b8aa8ccf2d",
-          "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk"
+          "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.18.1/LocalSend-1.19.1-android-arm64v8.apk"
         },
         "armeabi-v7a": {
           "versionCode": 662,
           "sha256": "a58b36731b6a93b33c25519dfc3843b30a6c84ea49c0867f4fbfde759e122354",
-          "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.1.1/LocalSend-1.19.1-android-arm32v7.apk"
+          "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm32v7.apk"
         },
         "x86_64": {
           "versionCode": 661,
@@ -30,7 +29,8 @@
           "sha256": "3ea72a4b691bd0feb576d010541b82300547673e0ac854e6f5d20a906e123060",
           "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-google-play.apk"
         }
-      }
+      },
+      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/org.localsend.localsend_app",
     }
   ]
 }
