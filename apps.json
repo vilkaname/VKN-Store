@@ -106,6 +106,23 @@
           "apkUrl": "https://static.rustore.ru/rustore-releases/stable/RuStore-mobile-1.117.1.0.apk"
         }
       }
+    },
+    {
+      "packageName": "ru.oneme.app",
+      "name": "МАКС: общение, звонки, сервисы",
+      "description": "МАКС — новая цифровая платформа для комфортного общения и решения повседневных задач. Звонки в мессенджере работают стабильно даже при слабом сигнале сети, чтобы вы всегда оставались на связи.",
+      "homepageUrl": "https://max.ru/",
+      "iconUrl": "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/icons/max_icon.png",
+      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/ru.oneme.app",
+      "versionDate": "2026-12-15",
+      "version": "26.45.0",
+      "releases": {
+        "universal": {
+          "versionCode": 6960,
+          "sha256": "a20d10ee60093083f0873efb9d404ce99196864041fb4c8fbaace30087491e5a",
+          "apkUrl": "https://download.max.ru/android/release/google/MAX.apk"
+        }
+      }
     }
   ]
 }
