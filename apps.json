@@ -35,7 +35,7 @@
     {
       "packageName": "org.fossify.phone",
       "name": "Fossify Phone",
-      "description": "Calls, contacts, blocking, and call history. Use call logs, contact shortcuts, number blocking, dialer tools, favorites, and multi-SIM support where Android exposes it.",
+      "description": "Empower your calls, safeguard your data. Fossify Phone redefines the mobile app experience with unmatched privacy and efficiency. Free from ads and intrusive permissions, it's designed for seamless and secure everyday communication.",
       "homepageUrl": "https://www.fossify.org/apps/phone/",
       "sourceCodeUrl": "https://github.com/FossifyOrg/Phone",
       "iconUrl": "https://raw.githubusercontent.com/FossifyOrg/Phone/main/app/src/main/ic_launcher-playstore.png",
