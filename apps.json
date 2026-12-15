@@ -6,8 +6,6 @@
       "description": "LocalSend is a cross-platform app that enables secure communication between devices using a REST API and HTTPS encryption. Unlike other messaging apps that rely on external servers, LocalSend doesn't require an internet connection or third-party servers, making it a fast and reliable solution for local communication.",
       "homepageUrl": "https://localsend.org/",
       "sourceCodeUrl": "https://github.com/localsend/localsend",
-      "iconUrl": "https://raw.githubusercontent.com/localsend/localsend/main/app/android/app/src/main/ic_launcher-playstore.png",
-      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/org.localsend.localsend_app",
       "versionDate": "2026-12-11",
       "changelog": [
         "• feat: show a banner in the receive tab instead of a popup for what's new after an update",
@@ -51,8 +49,6 @@
       "description": "Empower your calls, safeguard your data. Fossify Phone redefines the mobile app experience with unmatched privacy and efficiency. Free from ads and intrusive permissions, it's designed for seamless and secure everyday communication.",
       "homepageUrl": "https://www.fossify.org/apps/phone/",
       "sourceCodeUrl": "https://github.com/FossifyOrg/Phone",
-      "iconUrl": "https://raw.githubusercontent.com/FossifyOrg/Phone/main/app/src/main/ic_launcher-playstore.png",
-      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/org.fossify.phone",
       "versionDate": "2026-02-13",
       "changelog": [
         "Changed",
@@ -75,8 +71,6 @@
       "description": "Fossify Messenger is your trusted messaging companion, designed to enhance your messaging experience in various ways.",
       "homepageUrl": "https://www.fossify.org/apps/messages/",
       "sourceCodeUrl": "https://github.com/FossifyOrg/Messages",
-      "iconUrl": "https://raw.githubusercontent.com/FossifyOrg/Messages/main/app/src/main/ic_launcher-playstore.png",
-      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/org.fossify.messages",
       "versionDate": "2026-11-21",
       "changelog": [
         "Changed",
@@ -95,8 +89,6 @@
       "name": "RuStore",
       "description": "RuStore — официальный российский магазин приложений для Android, HarmonyOS и ОС Аврора. В каталоге RuStore свыше 110 тысяч программ и игр от разработчиков из 70 стран, включая банковские и государственные приложения. Все приложения в RuStore проходят проверку на безопасность через «Лабораторию Касперского» и ручную модерацию.",
       "homepageUrl": "https://www.rustore.ru/",
-      "iconUrl": "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/icons/rustore_icon.png",
-      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/ru.vk.store",
       "versionDate": "2026-12-15",
       "version": "1.117.1.0",
       "releases": {
@@ -112,8 +104,6 @@
       "name": "МАКС: общение, звонки, сервисы",
       "description": "МАКС — новая цифровая платформа для комфортного общения и решения повседневных задач. Звонки в мессенджере работают стабильно даже при слабом сигнале сети, чтобы вы всегда оставались на связи.",
       "homepageUrl": "https://max.ru/",
-      "iconUrl": "https://raw.githubusercontent.com/vilkaname/vkn-store/main/media/icons/max_icon.png",
-      "screenshotsFolder": "https://github.com/vilkaname/vkn-store/tree/main/media/ru.oneme.app",
       "versionDate": "2026-12-15",
       "version": "26.45.0",
       "releases": {
