@@ -117,6 +117,30 @@
           "apkUrl": "https://download.max.ru/android/release/google/MAX.apk"
         }
       }
+    },
+    {
+      "packageName": "org.fossify.contacts",
+      "name": "Fossify Contacts",
+      "description": "Introducing Fossify Contacts - the next evolution in contact management. Poised to redefine how you manage your contacts, our app combines simplicity with advanced features, tailored for both personal and professional use.",
+      "homepageUrl": "https://www.fossify.org/apps/contacts/",
+      "sourceCodeUrl": "https://github.com/FossifyOrg/Contacts",
+      "versionDate": "2026-01-30",
+      "changelog": [
+        "Added",
+        "• Added support for custom fonts",
+        "Changed",
+        "• Tapping contact photo in lists now launches the contact details page",
+        "• Updated translations",
+        "Fixed",
+        "• Fixed incorrect spacing between prefix and last name"
+      ],
+      "releases": {
+        "universal": {
+          "versionCode": 13,
+          "sha256": "6a89be96b5ec39f5e2b11bd61dc7031f4b88261b324ab13af5743fbc62f0cddb",
+          "apkUrl": "https://github.com/FossifyOrg/Contacts/releases/download/1.6.0/contacts-13-foss-release.apk"
+        }
+      }
     }
   ]
 }
