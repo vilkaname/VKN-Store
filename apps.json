@@ -141,6 +141,43 @@
           "apkUrl": "https://github.com/FossifyOrg/Contacts/releases/download/1.6.0/contacts-13-foss-release.apk"
         }
       }
+    },
+    {
+      "packageName": "com.vkn.multitool",
+      "name": "MultiTool",
+      "description": "A free, all-in-one app with no ads or built-in trackers. Most tools work entirely offline. What’s inside? Generators, ciphers, games, utilities, support for multiple languages, and a minimalist interface.",
+      "homepageUrl": "https://t.me/multitool_android_bot",
+      "versionDate": "2026-12-13",
+      "changelog": [
+        "• Added four ciphers: Affine, Rail Fence, Polybius Square, and Bacon.",
+        "• Added cipher descriptions with examples. Enable the Info button in General settings.",
+        "• Added Belarusian translations for the app and support for news in Belarusian.",
+        "• Added Tatar translations for the app and support for news in Tatar."
+      ],
+      "releases": {
+        "universal": {
+          "versionCode": 50015,
+          "sha256": "ef7483ca3e51e4c1ab2571639d83db4e5eefe96a244e6e1d7856f42e7457dca1",
+          "apkUrl": "https://github.com/vilkaname/VKN-Store/releases/download/18.12.26/MultiTool.18-12-26.apk"
+        }
+      }
+    },
+    {
+      "packageName": "com.vkn.youtubedownloader",
+      "name": "YouTube Downloader",
+      "description": "Finally, a working YouTube video downloader. Offers a choice of format and quality, plus support for 2 languages.",
+      "homepageUrl": "https://t.me/youtubedownloader_android",
+      "versionDate": "2026-12-09",
+      "changelog": [
+        "• Added support for background downloading",
+      ],
+      "releases": {
+        "universal": {
+          "versionCode": 2,
+          "sha256": "1cf6aa0d4ebc8f42a2ebd480812200dc8684cf552b14809be4d343adcea2ca1e",
+          "apkUrl": "https://github.com/vilkaname/VKN-Store/releases/download/09.12.26/YouTube.Downloader.09-12-26.apk"
+        }
+      }
     }
   ]
 }
