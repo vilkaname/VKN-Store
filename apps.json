@@ -185,7 +185,6 @@
       "description": "Telegram – простое, быстрое и безопасное приложение для обмена сообщениями. Telegram входит в пятёрку самых скачиваемых приложений в мире, им пользуются более миллиарда человек.",
       "homepageUrl": "https://telegram.org",
       "versionDate": "2026-12-07",
-      "version": "13.4.6",
       "changelog": [
         "• мелкие исправления ленты новостей",
         "• поддержка корейского, болгарского, сербского, хорватского, словенского, боснийского и македонского языков в распознавании речи",
@@ -196,7 +195,7 @@
         "universal": {
           "versionCode": 74219,
           "sha256": "aea96bd8cbd9149009215cace1f98665e52b7d46967ca2e1a29e57967a241520",
-          "apkUrl": "https://telegram.org/dl/android/apk"
+          "apkUrl": "https://github.com/vilkaname/VKN-Store/releases/download/13.4.6/Telegram.13.4.6.apk"
         }
       }
     }
