@@ -3,7 +3,7 @@
     {
       "packageName": "org.localsend.localsend_app",
       "name": "LocalSend: Transfer Files",
-      "description": "LocalSend is a cross-platform app that enables secure communication between devices using a REST API and HTTPS encryption. Unlike other messaging apps that rely on external servers, LocalSend doesn't require an internet connection or third-party servers, making it a fast and reliable solution for local communication.",
+      "description": "LocalSend — кроссплатформенное приложение, обеспечивающее безопасную связь между устройствами с использованием REST API и HTTPS-шифрования. В отличие от других мессенджеров, которые полагаются на внешние серверы, LocalSend не требует подключения к интернету или сторонних серверов, что делает его быстрым и надёжным решением для локального обмена данными.",
       "homepageUrl": "https://localsend.org/",
       "sourceCodeUrl": "https://github.com/localsend/localsend",
       "versionDate": "2026-12-11",
@@ -46,7 +46,7 @@
     {
       "packageName": "org.fossify.phone",
       "name": "Fossify Phone",
-      "description": "Empower your calls, safeguard your data. Fossify Phone redefines the mobile app experience with unmatched privacy and efficiency. Free from ads and intrusive permissions, it's designed for seamless and secure everyday communication.",
+      "description": "Расширьте возможности звонков и защитите свои данные. Fossify Phone по-новому определяет опыт использования мобильных приложений благодаря непревзойдённой конфиденциальности и эффективности. Без рекламы и навязчивых разрешений — приложение создано для удобной и безопасной повседневной связи.",
       "homepageUrl": "https://www.fossify.org/apps/phone/",
       "sourceCodeUrl": "https://github.com/FossifyOrg/Phone",
       "versionDate": "2026-02-13",
@@ -68,7 +68,7 @@
     {
       "packageName": "org.fossify.messages",
       "name": "Fossify Messages",
-      "description": "Fossify Messenger is your trusted messaging companion, designed to enhance your messaging experience in various ways.",
+      "description": "Fossify Messenger — ваш надёжный помощник для обмена сообщениями, созданный, чтобы улучшить работу с сообщениями самыми разными способами.",
       "homepageUrl": "https://www.fossify.org/apps/messages/",
       "sourceCodeUrl": "https://github.com/FossifyOrg/Messages",
       "versionDate": "2026-11-21",
@@ -121,7 +121,7 @@
     {
       "packageName": "org.fossify.contacts",
       "name": "Fossify Contacts",
-      "description": "Introducing Fossify Contacts - the next evolution in contact management. Poised to redefine how you manage your contacts, our app combines simplicity with advanced features, tailored for both personal and professional use.",
+      "description": "Представляем Fossify Contacts — следующий этап в управлении контактами. Наше приложение призвано изменить подход к работе с контактами: оно сочетает простоту с расширенными возможностями и подходит как для личного, так и для профессионального использования.",
       "homepageUrl": "https://www.fossify.org/apps/contacts/",
       "sourceCodeUrl": "https://github.com/FossifyOrg/Contacts",
       "versionDate": "2026-01-30",
@@ -145,7 +145,7 @@
     {
       "packageName": "com.vkn.multitool",
       "name": "MultiTool",
-      "description": "A free, all-in-one app with no ads or built-in trackers. Most tools work entirely offline. What’s inside? Generators, ciphers, games, utilities, support for multiple languages, and a minimalist interface.",
+      "description": "Бесплатное универсальное приложение без рекламы и встроенных трекеров. Большинство инструментов работают полностью офлайн. Что внутри? Генераторы, шифры, игры, утилиты, поддержка нескольких языков и минималистичный интерфейс.",
       "homepageUrl": "https://t.me/multitool_android_bot",
       "versionDate": "2026-12-13",
       "changelog": [
@@ -165,17 +165,38 @@
     {
       "packageName": "com.vkn.youtubedownloader",
       "name": "YouTube Downloader",
-      "description": "Finally, a working YouTube video downloader. Offers a choice of format and quality, plus support for 2 languages.",
+      "description": "Наконец-то работающий загрузчик видео с YouTube. Позволяет выбирать формат и качество, а также поддерживает 2 языка.",
       "homepageUrl": "https://t.me/youtubedownloader_android",
       "versionDate": "2026-12-09",
       "changelog": [
-        "• Added support for background downloading",
+        "• Added support for background downloading"
       ],
       "releases": {
         "universal": {
           "versionCode": 2,
           "sha256": "1cf6aa0d4ebc8f42a2ebd480812200dc8684cf552b14809be4d343adcea2ca1e",
           "apkUrl": "https://github.com/vilkaname/VKN-Store/releases/download/09.12.26/YouTube.Downloader.09-12-26.apk"
+        }
+      }
+    },
+    {
+      "packageName": "org.telegram.messenger.web",
+      "name": "Telegram",
+      "description": "Telegram – простое, быстрое и безопасное приложение для обмена сообщениями. Telegram входит в пятёрку самых скачиваемых приложений в мире, им пользуются более миллиарда человек.",
+      "homepageUrl": "https://telegram.org",
+      "versionDate": "2026-12-07",
+      "version": "13.4.6",
+      "changelog": [
+        "• minor news feed fixes",
+        "• Korean, Bulgarian, Serbian, Croatian, Slovenian, Bosnian, Macedonian languages support in speech to text",
+        "• minor bug fixes: emoji suggestions tapping, pkpass preview not showing, glitches in section pages, other",
+        "• crash fixes"
+      ],
+      "releases": {
+        "universal": {
+          "versionCode": 74219,
+          "sha256": "aea96bd8cbd9149009215cace1f98665e52b7d46967ca2e1a29e57967a241520",
+          "apkUrl": "https://telegram.org/dl/android/apk"
         }
       }
     }
