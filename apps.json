@@ -8,17 +8,17 @@
       "sourceCodeUrl": "https://github.com/localsend/localsend",
       "versionDate": "2026-12-11",
       "changelog": [
-        "• feat: show a banner in the receive tab instead of a popup for what's new after an update",
-        "• feat(android): draw a focus ring around the focused control on TV",
-        "• security: verify the saved fingerprint when sending to a favorite device",
-        "• security: limit the size of JSON request bodies to prevent memory exhaustion",
-        "• perf: stop the rotating logo animation when idle, covered or in background",
-        "• fix: show loading indicator while importing a large file selection from Send to or launch arguments",
-        "• fix: keep multicast discovery working on old kernels without SO_REUSEPORT",
-        "• fix: remove dead Ko-fi donate button",
-        "• fix(cli): remove the file of an upload that did not complete",
-        "• fix(android): navigation fixes for TV",
-        "• fix(linux): drag and drop from Dolphin and other portal-based file managers adds no files"
+        "• feat: показывать баннер во вкладке приёма вместо всплывающего окна с нововведениями после обновления",
+        "• feat(android): рисовать кольцо фокуса вокруг активного элемента управления на ТВ",
+        "• security: проверять сохранённый отпечаток при отправке на избранное устройство",
+        "• security: ограничить размер тел JSON-запросов, чтобы предотвратить исчерпание памяти",
+        "• perf: останавливать анимацию вращающегося логотипа в режиме простоя, при перекрытии или в фоне",
+        "• fix: показывать индикатор загрузки при импорте большого набора файлов из «Отправить в» или аргументов запуска",
+        "• fix: сохранять работу multicast-обнаружения на старых ядрах без SO_REUSEPORT",
+        "• fix: удалить неработающую кнопку пожертвования Ko-fi",
+        "• fix(cli): удалять файл незавершённой загрузки",
+        "• fix(android): исправления навигации для ТВ",
+        "• fix(linux): перетаскивание из Dolphin и других файловых менеджеров на основе portal не добавляет файлы"
       ],
       "releases": {
         "arm64-v8a": {
@@ -51,11 +51,11 @@
       "sourceCodeUrl": "https://github.com/FossifyOrg/Phone",
       "versionDate": "2026-02-13",
       "changelog": [
-        "Changed",
-        "• Updated translations",
-        "Fixed",
-        "• Fixed truncated long names in call history",
-        "• Fixed truncated long names on call screen"
+        "Изменено",
+        "• Обновлены переводы",
+        "Исправлено",
+        "• Исправлено обрезание длинных имён в истории вызовов",
+        "• Исправлено обрезание длинных имён на экране вызова"
       ],
       "releases": {
         "universal": {
@@ -73,8 +73,8 @@
       "sourceCodeUrl": "https://github.com/FossifyOrg/Messages",
       "versionDate": "2026-11-21",
       "changelog": [
-        "Changed",
-        "• Updated translations"
+        "Изменено",
+        "• Обновлены переводы"
       ],
       "releases": {
         "universal": {
@@ -126,13 +126,13 @@
       "sourceCodeUrl": "https://github.com/FossifyOrg/Contacts",
       "versionDate": "2026-01-30",
       "changelog": [
-        "Added",
-        "• Added support for custom fonts",
-        "Changed",
-        "• Tapping contact photo in lists now launches the contact details page",
-        "• Updated translations",
-        "Fixed",
-        "• Fixed incorrect spacing between prefix and last name"
+        "Добавлено",
+        "• Добавлена поддержка пользовательских шрифтов",
+        "Изменено",
+        "• Нажатие на фото контакта в списках теперь открывает страницу сведений о контакте",
+        "• Обновлены переводы",
+        "Исправлено",
+        "• Исправлен неверный интервал между префиксом и фамилией"
       ],
       "releases": {
         "universal": {
@@ -149,10 +149,10 @@
       "homepageUrl": "https://t.me/multitool_android_bot",
       "versionDate": "2026-12-13",
       "changelog": [
-        "• Added four ciphers: Affine, Rail Fence, Polybius Square, and Bacon.",
-        "• Added cipher descriptions with examples. Enable the Info button in General settings.",
-        "• Added Belarusian translations for the app and support for news in Belarusian.",
-        "• Added Tatar translations for the app and support for news in Tatar."
+        "• Добавлены четыре шифра: аффинный, зигзаг, квадрат Полибия и шифр Бэкона.",
+        "• Добавлены описания шифров с примерами. Включите кнопку «Инфо» в настройках.",
+        "• Добавлены белорусские переводы приложения и поддержка новостей на белорусском языке.",
+        "• Добавлены татарские переводы приложения и поддержка новостей на татарском языке."
       ],
       "releases": {
         "universal": {
@@ -169,7 +169,7 @@
       "homepageUrl": "https://t.me/youtubedownloader_android",
       "versionDate": "2026-12-09",
       "changelog": [
-        "• Added support for background downloading"
+        "• Добавлена поддержка фоновой загрузки"
       ],
       "releases": {
         "universal": {
@@ -187,10 +187,10 @@
       "versionDate": "2026-12-07",
       "version": "13.4.6",
       "changelog": [
-        "• minor news feed fixes",
-        "• Korean, Bulgarian, Serbian, Croatian, Slovenian, Bosnian, Macedonian languages support in speech to text",
-        "• minor bug fixes: emoji suggestions tapping, pkpass preview not showing, glitches in section pages, other",
-        "• crash fixes"
+        "• мелкие исправления ленты новостей",
+        "• поддержка корейского, болгарского, сербского, хорватского, словенского, боснийского и македонского языков в распознавании речи",
+        "• мелкие исправления ошибок: нажатие на подсказки эмодзи, неотображение предпросмотра pkpass, сбои на страницах разделов и другое",
+        "• исправления вылетов"
       ],
       "releases": {
         "universal": {
