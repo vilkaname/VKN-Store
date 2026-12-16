@@ -68,7 +68,7 @@
     {
       "packageName": "org.fossify.messages",
       "name": "Fossify Messages",
-      "description": "Fossify Messenger — ваш надёжный помощник для обмена сообщениями, созданный, чтобы улучшить работу с сообщениями самыми разными способами.",
+      "description": "Fossify Messages — ваш надёжный помощник для обмена сообщениями, созданный, чтобы улучшить работу с сообщениями самыми разными способами.",
       "homepageUrl": "https://www.fossify.org/apps/messages/",
       "sourceCodeUrl": "https://github.com/FossifyOrg/Messages",
       "versionDate": "2026-11-21",
