@@ -317,6 +317,21 @@
       ],
       "homepageUrl": "https://www.fossify.org/apps/file-manager/",
       "sourceCodeUrl": "https://github.com/FossifyOrg/File-Manager"
+    },
+    {
+      "releases": {
+        "universal": {
+          "apkUrl": "https://store.nashstore.ru/nashstore/download",
+          "sha256": "1e6888ad93f526fc1204d4f50d6dac29abc28366ee54f2efc310e0ab9839740b",
+          "versionCode": 92
+        }
+      },
+      "homepageUrl": "https://nashstore.ru/",
+      "name": "NashStore",
+      "version": "1.0.0",
+      "versionDate": "2026-08-06",
+      "packageName": "com.nashstore",
+      "description": "Альтернативный, независимый, санкционно-устойчивый магазин приложений для Android. Верните себе доступ к сервисам и приложениям, к которым Вы привыкли. Откройте для себя новые возможности с новыми приложениями."
     }
   ]
 }
