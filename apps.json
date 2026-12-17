@@ -198,6 +198,48 @@
           "apkUrl": "https://github.com/vilkaname/VKN-Store/releases/download/13.4.6/Telegram.13.4.6.apk"
         }
       }
+    },
+    {
+      "releases": {
+        "universal": {
+          "apkUrl": "https://github.com/FossifyOrg/Paint/releases/download/1.4.0/paint-7-foss-release.apk",
+          "versionCode": 7,
+          "sha256": "b949ad0a1eafce616e9e6c6f5fa5b265e4b8ad426303a245be921a6e0c0def5e"
+        }
+      },
+      "name": "Fossify Paint",
+      "packageName": "org.fossify.paint",
+      "versionDate": "2026-01-30",
+      "description": "Это ваше любимое приложение для лёгкого создания зарисовок и творческого самовыражения. Хотите ли вы нарисовать что-то забавное или создать цифровое искусство, Fossify Paint создан, чтобы предоставить вам полный контроль, при этом уважая вашу конфиденциальность.",
+      "changelog": [
+        "Добавлено:",
+        "• Поддержка пользовательских шрифтов",
+        "Изменено:",
+        "• Обновлены переводы"
+      ],
+      "sourceCodeUrl": "https://github.com/FossifyOrg/Paint",
+      "homepageUrl": "https://www.fossify.org/apps/paint/"
+    },
+    {
+      "releases": {
+        "universal": {
+          "apkUrl": "https://github.com/FossifyOrg/Calculator/releases/download/1.4.0/calculator-10-foss-release.apk",
+          "versionCode": 10,
+          "sha256": "7c5443c22d6d62c67dfe80df33ea9161ff0fa440f92590bcb45d7008b57613ed"
+        }
+      },
+      "name": "Fossify Calculator",
+      "packageName": "org.fossify.math",
+      "description": "Ваш универсальный и эффективный инструмент для всех ваших расчётных задач. Наслаждайтесь стильным, современным дизайном в сочетании с мощным функционалом, идеально подходящим как для простых расчётов, так и для более сложных задач.",
+      "versionDate": "2026-01-30",
+      "changelog": [
+        "Добавлено:",
+        "• Поддержка пользовательских шрифтов",
+        "Изменено:",
+        "• Обновлены переводы"
+      ],
+      "homepageUrl": "https://www.fossify.org/apps/calculator/",
+      "sourceCodeUrl": "https://github.com/FossifyOrg/Calculator"
     }
   ]
 }
