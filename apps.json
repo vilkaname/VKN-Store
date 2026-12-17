@@ -147,7 +147,7 @@
       "name": "MultiTool",
       "description": "Универсальное приложение без рекламы и встроенных трекеров. Большинство инструментов работают полностью офлайн. Что внутри? Генераторы, шифры, игры, утилиты, поддержка нескольких языков и минималистичный интерфейс.",
       "homepageUrl": "https://t.me/multitool_android_bot",
-      "versionDate": "2026-12-13",
+      "versionDate": "2026-12-17",
       "changelog": [
         "• Добавлены четыре шифра: аффинный, зигзаг, квадрат Полибия и шифр Бэкона.",
         "• Добавлены описания шифров с примерами. Включите кнопку «Инфо» в настройках.",
@@ -156,9 +156,9 @@
       ],
       "releases": {
         "universal": {
-          "versionCode": 50015,
-          "sha256": "ef7483ca3e51e4c1ab2571639d83db4e5eefe96a244e6e1d7856f42e7457dca1",
-          "apkUrl": "https://github.com/vilkaname/VKN-Store/releases/download/18.12.26/MultiTool.18-12-26.apk"
+          "versionCode": 50016,
+          "sha256": "053102477e6f99df9bc079a272b57bbf4ad939b4213d4b39831bdc7eaf06ed9e",
+          "apkUrl": "https://github.com/vilkaname/VKN-Store/releases/download/19.12.26/MultiTool.19-12-26.apk"
         }
       }
     },
