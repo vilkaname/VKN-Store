@@ -239,6 +239,84 @@
       ],
       "homepageUrl": "https://www.fossify.org/apps/calculator/",
       "sourceCodeUrl": "https://github.com/FossifyOrg/Calculator"
+    },
+    {
+      "releases": {
+        "universal": {
+          "apkUrl": "https://github.com/bitwarden/android/releases/download/v2026.12.0-bwpm/com.x8bit.bitwarden.apk",
+          "sha256": "0656d28820c101f5b2fbce56623a42eda8237ba3c06d5011f59226fedc69b48e",
+          "versionCode": 22118
+        }
+      },
+      "name": "Bitwarden - Менеджер паролей",
+      "packageName": "com.x8bit.bitwarden",
+      "versionDate": "2026-12-11",
+      "description": "Простой и безопасный способ хранить все ваши логины и пароли и легко их синхронизировать между всеми вашими устройствами. Расширение приложения Bitwarden позволяет быстро войти на любой веб-сайт с помощью Safari или Chrome и поддерживается сотнями других популярных приложений.",
+      "changelog": [
+        "• Повышена безопасность учётной записи",
+        "• Исправлена ​​ошибка, из-за которой настройка специальных возможностей отображалась как выключенная, хотя на самом деле была включена"
+      ],
+      "version": "2026.12.0",
+      "sourceCodeUrl": "https://github.com/bitwarden/android",
+      "homepageUrl": "https://bitwarden.com/"
+    },
+    {
+      "releases": {
+        "universal": {
+          "apkUrl": "https://github.com/FossifyOrg/Documents/releases/download/1.2.2/documents-30-foss-release.apk",
+          "versionCode": 30,
+          "sha256": "448b5a6fb5a7b5814519174844b1c054d48ce200e9c3e4ae2dc3294ab0eabe5c"
+        },
+        "armeabi-v7a": {
+          "apkUrl": "https://github.com/FossifyOrg/Documents/releases/download/1.2.2/documents-31-foss-armeabi-v7a-release.apk",
+          "versionCode": 31,
+          "sha256": "fe04000a26dd6e7c344275fe937b69d3bdac317ef921cc8b3b7c197f086dd2c5"
+        },
+        "arm64-v8a": {
+          "apkUrl": "https://github.com/FossifyOrg/Documents/releases/download/1.2.2/documents-32-foss-arm64-v8a-release.apk",
+          "versionCode": 32,
+          "sha256": "fe7c2450bc47044c4090fbd0cf63e4bd3151df53ced05cfdba79f815ea3fc2c9"
+        },
+        "x86": {
+          "apkUrl": "https://github.com/FossifyOrg/Documents/releases/download/1.2.2/documents-33-foss-x86-release.apk",
+          "versionCode": 33,
+          "sha256": "0ccf91123ab9157d7c40583bc17411bcc55be8ab24779f091293a03949552217"
+        },
+        "x86_64": {
+          "apkUrl": "https://github.com/FossifyOrg/Documents/releases/download/1.2.2/documents-34-foss-x86_64-release.apk",
+          "versionCode": 34,
+          "sha256": "2a2c510622deba7d82fa9acb866d3c03c1bd6a15b5039ee56363feddbaad1c0e"
+        }
+      },
+      "name": "Fossify Documents",
+      "packageName": "org.fossify.documents",
+      "versionDate": "2026-11-21",
+      "homepageUrl": "https://www.fossify.org/apps/documents/",
+      "sourceCodeUrl": "https://github.com/FossifyOrg/Documents",
+      "description": "Приватная программа для чтения и организации документов в автономном режиме, созданная для простоты использования. Открывайте файлы PDF, DOCX, текстовые файлы, Markdown, CSV, TSV и HTML и держите важные документы под рукой без рекламы, отслеживания или доступа в интернет.",
+      "changelog": [
+        "Changed:",
+        "• Updated translations"
+      ]
+    },
+    {
+      "releases": {
+        "universal": {
+          "apkUrl": "https://github.com/FossifyOrg/File-Manager/releases/download/1.6.5/file-manager-17-foss-release.apk",
+          "versionCode": 17,
+          "sha256": "ba653eade09420992b7d0168febf2bf2b7c0b5392c0c1199a5c2a752d20dc9f4"
+        }
+      },
+      "name": "Fossify File Manager",
+      "packageName": "org.fossify.filemanager",
+      "versionDate": "2026-11-21",
+      "description": "Устали от файловых менеджеров, которые замедляют работу и вторгаются в вашу личную жизнь? Откройте для себя молниеносную, безопасную и полностью настраиваемую работу с файловым менеджером Fossify.",
+      "changelog": [
+        "Changed:",
+        "• Updated translations"
+      ],
+      "homepageUrl": "https://www.fossify.org/apps/file-manager/",
+      "sourceCodeUrl": "https://github.com/FossifyOrg/File-Manager"
     }
   ]
 }
