@@ -336,16 +336,16 @@
     {
       "releases": {
         "universal": {
-          "sha256": "cd28260148eb0aeba1a6fdc98f5274101932f3e3e934bf138545f4d2556e254d",
-          "versionCode": 2024802030,
-          "apkUrl": "https://d.apkpure.com/b/APK/com.zhiliaoapp.musically?versionCode=2024802030"
+          "sha256": "685178040a8ae0eff5c4da48e1de05274acd4ab0d8c8f4dfb4b00b91d7b441c0",
+          "versionCode": 2024803020,
+          "apkUrl": "https://d.apkpure.com/b/APK/com.zhiliaoapp.musically?versionCode=2024803020"
         }
       },
       "description": "Социальная медиаплатформа, ориентированная на короткие видеоролики, которая позволяет создавать и редактировать собственные видео, а затем легко делиться ими со своими лучшими друзьями и другими пользователями по всему миру. В вашем распоряжении сотни фильтров и других инструментов, с помощью которых вы сможете придать впечатляющее оформление всем вашим творениям.",
       "name": "TikTok - Videos, Shop & LIVE",
       "packageName": "com.zhiliaoapp.musically",
-      "version": "48.2.3",
-      "versionDate": "2026-12-11",
+      "version": "48.3.2",
+      "versionDate": "2026-12-17",
       "downloadSource": "APKPure",
       "changelog": [
         "Легко публикуйте видео и фотографии в TikTok благодаря исправлениям ошибок и улучшениям производительности."
