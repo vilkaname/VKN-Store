@@ -398,9 +398,9 @@
     {
       "releases": {
         "universal": {
-          "apkUrl": "https://github.com/tiann/iDroid/releases/download/v0.13.0/iDroid-v0.13.0.apk",
-          "sha256": "15ce45c1636adc0d69777b6eaf7499c42d876cc20ae7d689790e86d81407ef68",
-          "versionCode": 1937
+          "apkUrl": "https://github.com/tiann/iDroid/releases/download/v0.14.0/iDroid-v0.14.0.apk",
+          "sha256": "24910acee209668ed1f2d0231b12b81c36284d70987d97d02386e190ea5eb4fd",
+          "versionCode": 2060
         }
       },
       "name": "iDroid",
@@ -408,7 +408,7 @@
       "description": "Без перепрошивки. Нативная скорость. До 120 FPS.\niDroid запускает iOS на телефоне с Android как обычное приложение, а сам Android остаётся прежним: откройте его, и меньше чем через минуту настоящая iOS загрузится до экрана «Домой».",
       "sourceCodeUrl": "https://github.com/tiann/iDroid",
       "packageName": "dev.idroid.panel",
-      "versionDate": "2026-12-28"
+      "versionDate": "2026-12-29"
     }
   ]
 }
