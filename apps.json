@@ -394,6 +394,21 @@
         "- Внутренние изменения."
       ],
       "description": "Комплексная защита от всех типов угроз для мобильных устройств под управлением Android OS 5.0 — 16, а также телевизоров, медиапроигрывателей и игровых консолей на платформе Android TV 5.0+. Продукт действует бесплатно в течение 14 дней, после чего необходимо приобрести коммерческую лицензию на 1 год или больше. "
+    },
+    {
+      "releases": {
+        "universal": {
+          "apkUrl": "https://github.com/tiann/iDroid/releases/download/v0.13.0/iDroid-v0.13.0.apk",
+          "sha256": "15ce45c1636adc0d69777b6eaf7499c42d876cc20ae7d689790e86d81407ef68",
+          "versionCode": 1937
+        }
+      },
+      "name": "iDroid",
+      "homepageUrl": "https://idroid.run/",
+      "description": "Без перепрошивки. Нативная скорость. До 120 FPS.\niDroid запускает iOS на телефоне с Android как обычное приложение, а сам Android остаётся прежним: откройте его, и меньше чем через минуту настоящая iOS загрузится до экрана «Домой».",
+      "sourceCodeUrl": "https://github.com/tiann/iDroid",
+      "packageName": "dev.idroid.panel",
+      "versionDate": "2026-12-28"
     }
   ]
 }
