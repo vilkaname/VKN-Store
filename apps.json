@@ -385,7 +385,7 @@
       "version": "12.9.12",
       "name": "Dr.Web Security Space",
       "versionDate": "2026-10-08",
-      "packageName": "com.drweb.pro",
+      "packageName": "com.drweb.pro.market",
       "changelog": [
         "- Обновлено лицензионное соглашение.",
         "- Обновлено антивирусное ядро.",
