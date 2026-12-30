@@ -409,6 +409,25 @@
       "sourceCodeUrl": "https://github.com/tiann/iDroid",
       "packageName": "dev.idroid.panel",
       "versionDate": "2026-12-29"
+    },
+    {
+      "releases": {
+        "universal": {
+          "sha256": "5dde1e9eee24303e585dc061e1c8ace9d447acfdfb1699a8077221179f1b9f1d",
+          "versionCode": 62850,
+          "apkUrl": "https://d.apkpure.com/b/XAPK/com.vkontakte.android?versionCode=62850&nc=arm64-v8a&sv=28"
+        }
+      },
+      "packageName": "com.vkontakte.android",
+      "name": "ВКонтакте: музыка, видео, чат",
+      "downloadSource": "APKPure",
+      "versionDate": "2026-12-22",
+      "version": "10.2",
+      "changelog": [
+        "Внесли точечные правки в код. Так основные функции работают ещё стабильнее."
+      ],
+      "description": "Общение, бесплатные звонки, мессенджер и чат, музыка и видео, игры и мини-приложения для любых задач, десятки миллионов людей и безграничные возможности для развлечений, бизнеса и обмена новостями из любой точки мира.",
+      "homepageUrl": "https://vk.ru/"
     }
   ]
 }
