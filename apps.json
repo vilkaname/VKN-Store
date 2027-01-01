@@ -433,18 +433,69 @@
     {
       "releases": {
         "universal": {
-          "apkUrl": "https://github.com/tiann/iDroid/releases/download/v0.14.0/iDroid-v0.14.0.apk",
-          "sha256": "24910acee209668ed1f2d0231b12b81c36284d70987d97d02386e190ea5eb4fd",
-          "versionCode": 2060
+          "apkUrl": "https://github.com/tiann/iDroid/releases/download/v0.15.2/iDroid-v0.15.2.apk",
+          "sha256": "3d123f3dabefcaa2dd514305bf894dc46200836b91f527258bb9d42c387570ff",
+          "versionCode": 2386
         }
       },
       "name": "iDroid",
       "homepageUrl": "https://idroid.run/",
-      "description": "Без перепрошивки. Нативная скорость. До 120 FPS.\niDroid запускает iOS на телефоне с Android как обычное приложение, а сам Android остаётся прежним: откройте его, и меньше чем через минуту настоящая iOS загрузится до экрана «Домой».",
+      "description": "Без перепрошивки. Нативная скорость. До 120 FPS. iDroid запускает iOS на телефоне с Android как обычное приложение, а сам Android остаётся прежним: откройте его, и меньше чем через минуту настоящая iOS загрузится до экрана «Домой».",
       "sourceCodeUrl": "https://github.com/tiann/iDroid",
       "packageName": "dev.idroid.panel",
-      "versionDate": "2026-12-29",
-      "apkLabel": "iDroid"
+      "versionDate": "2027-01-01",
+      "apkLabel": "iDroid",
+      "changelog": [
+        "Important",
+        "v0.15.2 runs iOS 18.6.2 as well, and fixes the torn icons on the Snapdragon 870.",
+        "iOS 18.6.2 is a second iPhone 14 beside the one with iOS 27.2.1, with its own apps and data (#6238, #6368, #6392). On a phone that cannot hold its full frame rate with iOS 27, some screens are smoother: on a Pixel 6, Control Center draws about 89 frames a second instead of 28, and the Today View 74 instead of 45. The Home Screen and Settings are no faster, and a Xiaomi 17 holds close to 120 with both.",
+        "Adreno 650 (Snapdragon 865 and 870): app icons no longer come out torn or with black blocks (#6308). It was tested on a Snapdragon 870.",
+        "What v0.15.0 brought, such as a phone that no longer gets hot with an Apple Account signed in and the app's new look, is in its notes.",
+        "Note",
+        "v0.15.2 installs over v0.15.1 and earlier releases, and over a beta build: the installed systems and their firmware are kept. An installed iOS 27.2.1 stays as it is; nothing is changed to iOS 18.",
+        "Coming from v0.15.0, shortcuts such as Command-A on a Galaxy reach macOS only with Shizuku or root again (#6259).",
+        "Coming from v0.14.1 or earlier, see also what v0.15.0 changed: the floating button is on by default, a firmware download waits for Wi-Fi, and the first start after the update is slower once.",
+        "New",
+        "iOS 18.6.2 (#6238, #6368, #6392): choose it in the setup guide under More systems, or add it in Settings → Device. It is a download of about 9 GB and needs 39 GB of free storage to install. One system runs at a time.",
+        "Not offered there, because they are made for iOS 27.2.1: Bluetooth, CarPlay, the Apple Watch link, AirDrop to Quick Share, Irisin and tweaks, the Dynamic Island, and other screen sizes than the iPhone 14's.",
+        "Tested in the app on a Xiaomi 17. Camera, microphone and installing IPA files have not been tried on it yet.",
+        "Fixed",
+        "Adreno 650 (Snapdragon 865 and 870): torn icons and black blocks on the Home Screen, since v0.13.0 (#6308, tested on a POCO F4). The same change may help the Adreno 660 (Snapdragon 888); nobody has tried it there.",
+        "Thank you to @ethrvander131 for the Adreno 650 fix.",
+        "Install",
+        "Install iDroid-v0.15.2.apk on an arm64 Android device (over v0.15.1 or any earlier release from v0.2 on, over a beta build, or new): Android 11 or later with a supported GPU (KNOWN-ISSUES.md), LSE atomics, Linux 4.19 or later where the processor has no PAuth (with it, Linux 5.13 or later, or 5.10 with the PAC prctl backported, as in Android's 5.10 GKI), at least 6 GB of memory (8 GB recommended), 50 GB of free storage for iOS (about 39 GB with a local IPSW). Android 10 and devices whose GPU cannot draw iOS are not supported; iOS starts there only once you choose CPU rendering.",
+        "Open it. On a new install the first-run guide asks which system to run, checks the device, has you lift Android's child-process limit and allow background running, downloads the firmware from Apple's servers (about 11 GB for iOS, resumable) or takes your firmware file, and prepares it on the phone.",
+        "Known issues",
+        "iCloud Drive does not work (#6249).",
+        "Notifications that another app's server sends do not arrive while the app is in the background: Apple's push service needs a certificate that iDroid has not got (#3826).",
+        "iOS's whole screen can freeze (#5284, #5452, #5505), reported on phones with a Snapdragon 8 Elite or 8 Elite Gen 5. v0.14.1 fixed one way it could happen (#5853) and v0.15.0 two more (#5574, #5622), but whether they are theirs is not known. If it still happens to you, share the logs before you restart iOS.",
+        "iOS 18.6.2: the Weather widget can stay at \"Weather Unavailable\", and iOS restarted itself once during our tests, minutes into a first boot, for a reason not found.",
+        "Torn or flickering icons on the Adreno 660 (Snapdragon 888), since v0.13.0 (#5653, #5834, #5844, #5866, #5963, #6230): this version fixes them on the 650 and may do so here. If you still see them, on either, try Safe (No UBWC) or the other GPU driver in Settings → Display and graphics, restart iOS, and send us the logs.",
+        "Flickering or black blocks on other Adreno GPUs: if you still see it with this version, try the other choice in Settings → Display and graphics → GPU Driver, and open an issue with the logs.",
+        "Dynamic Island and the status bar can sit too high on some phones, such as the Galaxy S24 (#6012) and the POCO X8 Pro Max (#5994).",
+        "The Home Screen can look washed out with True Tone on (#5671), since v0.13.0. Turning True Tone off in iOS helps.",
+        "Signing in to an Apple Account can fail with \"Verification Failed\" (#2377).",
+        "CPU rendering is slow, an iPhone under it has no clock in the status bar (and on a new installation the large clock of Notification Center may not draw, #1593), and some screens and apps draw wrong. That is expected, and reports of it are not looked into.",
+        "PanVK on Mali can still draw wrong, such as glass in red or magenta, and run slowly on some phones (#4146, #4167, #4129, #6206).",
+        "Wireless CarPlay needs Android 16 or later and a receiver that uses IPv4. It has worked in one car, a 2020 BMW X3; a 2022 BMW 125i refused it (#5729), and a 2024 BMW 525i does not find the phone (#5920).",
+        "visionOS, tvOS, HomeView, macOS and the Apple Watch are experiments, and the iPad is less complete than the iPhone: expect services and apps that do not run.",
+        "Bluetooth headsets need Android 17 for pairing and playback; on earlier versions iOS still finds devices, a computer can still pair, and apps still reach LE devices. Headsets already paired with Android are not brought into iOS. Bluetooth stays off in macOS.",
+        "Irisin and tweaks are an experiment: a tweak written for a jailbroken iPhone may do nothing here, or crash what it is loaded into. Safe mode starts iOS without them.",
+        "Network: some apps may still have no network (#210); Settings' network check tells a failed lookup from a failed connection, so please add its result and your logs there. iOS has no cellular service of its own, also with Mobile signal on (#96), and cannot join a Wi-Fi network itself. If it shows \"Android Wi-Fi\" instead of the network's name, allow iDroid precise location in Android.",
+        "Video: frames may still be black where the video decoder crashes (#1006). The Android decoders are an experiment, off by default.",
+        "Less than 8 GB of memory: expect stutter. Android may stop iOS when memory runs low.",
+        "Android's navigation gestures can still take iOS's swipes at the top and bottom edges (#87): pin the screen, or give Android's gestures room of their own (Settings → Navigation and input).",
+        "PowerVR: a screen opened for the first time can stall while the driver compiles (#16).",
+        "Mali drivers without dualSrcBlend (the G615's, for one): swiping an app away in the app switcher can restart iOS (#472).",
+        "See KNOWN-ISSUES.md before reporting, and attach the logs (Settings → Feedback and diagnostics → Share logs). A report without logs is closed at once; reply to it with them and it is reopened.",
+        "Notes",
+        "This is a debuggable build, signed with the project's development key.",
+        "The firmware is Apple's software, under Apple's license; iDroid contains none of it. Irisin and the packages of its environment are their projects' software, downloaded from them when you install it; iDroid contains neither.",
+        "Built from 416b5ad. libreims_vgpu.so is reims-vgpu (GPL-2.0-or-later OR LGPL-3.0-or-later) with metal2vulkan, with the changes in gpu/patches/, and uses jemalloc (BSD-2-Clause). Where the phone's own driver falls short, the package's Turnip (Adreno) and PanVK (Mali, from JimVulkan/mali-panvk) are Mesa's (MIT); Turnip is loaded through libadrenotools.",
+        "iDroid's service and hooks inside iOS and tvOS are adapted from vphone-cli (MIT).",
+        "tvOS's update is unpacked with a port of liblzraven-rs's decoder (GPL-2.0-or-later) and code from CarrySeed (GPL-3.0-or-later).",
+        "SHA-256: 3d123f3dabefcaa2dd514305bf894dc46200836b91f527258bb9d42c387570ff"
+      ]
     },
     {
       "releases": {
@@ -465,6 +516,34 @@
       "description": "Общение, бесплатные звонки, мессенджер и чат, музыка и видео, игры и мини-приложения для любых задач, десятки миллионов людей и безграничные возможности для развлечений, бизнеса и обмена новостями из любой точки мира.",
       "homepageUrl": "https://vk.ru/",
       "apkLabel": "VK"
+    },
+    {
+      "releases": {
+        "armeabi-v7a": {
+          "versionCode": 2016202823,
+          "apkUrl": "https://d.apkpure.com/b/XAPK/org.mozilla.firefox?versionCode=2016202823&nc=armeabi-v7a&sv=26",
+          "sha256": "517b785ee2c7dcd623c4c8db7985ef6e2153724a2f72c61853c14519b02b5280"
+        },
+        "arm64-v8a": {
+          "versionCode": 2016202823,
+          "apkUrl": "https://d.apkpure.com/b/XAPK/org.mozilla.firefox?versionCode=2016202823&nc=arm64-v8a&sv=32",
+          "versionDate": "2026-12-23",
+          "sha256": "67d7c52463c9be6abcb7af08c5af5f5f3f29868667d86b78d667e38d99309857"
+        }
+      },
+      "name": "Firefox приватный браузер",
+      "packageName": "org.mozilla.firefox",
+      "apkLabel": "Firefox",
+      "versionDate": "2026-12-22",
+      "changelog": [
+        "- Fixed frequent crashes on some Android 12 devices, especially Xiaomi phones.",
+        "- Fixed a brief flash when moving between pages on websites that use animated page transitions."
+      ],
+      "description": "Быстрый и приватный браузер, который по умолчанию защищает вас. Он автоматически блокирует распространённые трекеры, помогает защитить ваши данные и позволяет уверенно пользоваться интернетом – без лишних настроек и потребности постоянно делать выбор.",
+      "downloadSource": "APKPure",
+      "version": "162.0.2",
+      "homepageUrl": "https://www.firefox.com/",
+      "sourceCodeUrl": "https://github.com/mozilla-firefox/firefox"
     }
   ]
 }
