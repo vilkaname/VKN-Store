@@ -332,10 +332,7 @@
         "Changed:",
         "• Updated translations"
       ],
-      "apkLabel": {
-        "ru": "Документы",
-        "en": "Documents"
-      }
+      "apkLabel": "Documents"
     },
     {
       "releases": {
