@@ -242,7 +242,11 @@
         "• Обновлены переводы"
       ],
       "sourceCodeUrl": "https://github.com/FossifyOrg/Paint",
-      "homepageUrl": "https://www.fossify.org/apps/paint/"
+      "homepageUrl": "https://www.fossify.org/apps/paint/",
+      "apkLabel": {
+        "en": "Paint",
+        "ru": "Рисование"
+      }
     },
     {
       "releases": {
