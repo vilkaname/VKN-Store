@@ -41,7 +41,8 @@
           "sha256": "3ea72a4b691bd0feb576d010541b82300547673e0ac854e6f5d20a906e123060",
           "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-google-play.apk"
         }
-      }
+      },
+      "apkLabel": "LocalSend"
     },
     {
       "packageName": "org.fossify.phone",
@@ -63,6 +64,10 @@
           "sha256": "d1ad08467034e5138a6e68f03b6e150f0bb010dfcbf490ff3d2bd4822b755728",
           "apkUrl": "https://github.com/FossifyOrg/Phone/releases/download/1.11.1/phone-22-foss-release.apk"
         }
+      },
+      "apkLabel": {
+        "ru": "Телефон",
+        "en": "Phone"
       }
     },
     {
@@ -82,6 +87,10 @@
           "sha256": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
           "apkUrl": "https://github.com/FossifyOrg/Messages/releases/download/1.10.3/messages-27-foss-release.apk"
         }
+      },
+      "apkLabel": {
+        "ru": "Сообщения",
+        "en": "Messages"
       }
     },
     {
@@ -97,7 +106,8 @@
           "sha256": "0d239ade114eef1531785c6e026d0000e32b1ba56d53c6efd6a685c37f745363",
           "apkUrl": "https://static.rustore.ru/rustore-releases/stable/RuStore-mobile-1.118.0.4.apk"
         }
-      }
+      },
+      "apkLabel": "RuStore"
     },
     {
       "packageName": "ru.oneme.app",
@@ -119,7 +129,8 @@
           "sha256": "bf1881a716070c306d5835fc1b26288154d30b0ce6bc57fbf25b5662cae3f50b",
           "apkUrl": "https://download.max.ru/android/release/google/MAX.apk"
         }
-      }
+      },
+      "apkLabel": "MAX"
     },
     {
       "packageName": "org.fossify.contacts",
@@ -143,6 +154,10 @@
           "sha256": "6a89be96b5ec39f5e2b11bd61dc7031f4b88261b324ab13af5743fbc62f0cddb",
           "apkUrl": "https://github.com/FossifyOrg/Contacts/releases/download/1.6.0/contacts-13-foss-release.apk"
         }
+      },
+      "apkLabel": {
+        "ru": "Контакты",
+        "en": "Contacts"
       }
     },
     {
@@ -162,7 +177,8 @@
           "sha256": "053102477e6f99df9bc079a272b57bbf4ad939b4213d4b39831bdc7eaf06ed9e",
           "apkUrl": "https://github.com/vilkaname/VKN-Store/releases/download/19.12.26/MultiTool.19-12-26.apk"
         }
-      }
+      },
+      "apkLabel": "MultiTool"
     },
     {
       "packageName": "com.vkn.youtubedownloader",
@@ -179,6 +195,10 @@
           "sha256": "1cf6aa0d4ebc8f42a2ebd480812200dc8684cf552b14809be4d343adcea2ca1e",
           "apkUrl": "https://github.com/vilkaname/VKN-Store/releases/download/09.12.26/YouTube.Downloader.09-12-26.apk"
         }
+      },
+      "apkLabel": {
+        "ru": "Загрузчик YouTube",
+        "en": "YouTube Downloader"
       }
     },
     {
@@ -200,7 +220,8 @@
           "apkUrl": "https://telegram.org/dl/android/apk"
         }
       },
-      "version": "13.4.6"
+      "version": "13.4.6",
+      "apkLabel": "Telegram"
     },
     {
       "releases": {
@@ -242,7 +263,11 @@
         "• Обновлены переводы"
       ],
       "homepageUrl": "https://www.fossify.org/apps/calculator/",
-      "sourceCodeUrl": "https://github.com/FossifyOrg/Calculator"
+      "sourceCodeUrl": "https://github.com/FossifyOrg/Calculator",
+      "apkLabel": {
+        "ru": "Калькулятор",
+        "en": "Calculator"
+      }
     },
     {
       "releases": {
@@ -262,7 +287,8 @@
       ],
       "version": "2026.12.0",
       "sourceCodeUrl": "https://github.com/bitwarden/android",
-      "homepageUrl": "https://bitwarden.com/"
+      "homepageUrl": "https://bitwarden.com/",
+      "apkLabel": "Bitwarden"
     },
     {
       "releases": {
@@ -301,7 +327,11 @@
       "changelog": [
         "Changed:",
         "• Updated translations"
-      ]
+      ],
+      "apkLabel": {
+        "ru": "Документы",
+        "en": "Documents"
+      }
     },
     {
       "releases": {
@@ -335,7 +365,8 @@
       "version": "1.0.0",
       "versionDate": "2026-08-06",
       "packageName": "com.nashstore",
-      "description": "Альтернативный, независимый, санкционно-устойчивый магазин приложений для Android. Верните себе доступ к сервисам и приложениям, к которым Вы привыкли. Откройте для себя новые возможности с новыми приложениями."
+      "description": "Альтернативный, независимый, санкционно-устойчивый магазин приложений для Android. Верните себе доступ к сервисам и приложениям, к которым Вы привыкли. Откройте для себя новые возможности с новыми приложениями.",
+      "apkLabel": "NashStore"
     },
     {
       "releases": {
@@ -353,7 +384,8 @@
       "changelog": [
         "В этой версии была улучшена общая производительность и устранены некоторые неполадки."
       ],
-      "versionDate": "2026-07-23"
+      "versionDate": "2026-07-23",
+      "apkLabel": "Kaspersky"
     },
     {
       "releases": {
@@ -371,7 +403,8 @@
       "changelog": [
         "Заметных изменений нет, но в этой версии мы исправили небольшие недочеты и поработали над кодом."
       ],
-      "versionDate": "2026-12-21"
+      "versionDate": "2026-12-21",
+      "apkLabel": "Т-Банк"
     },
     {
       "releases": {
@@ -393,7 +426,8 @@
         "- Повышена стабильность работы приложения.",
         "- Внутренние изменения."
       ],
-      "description": "Комплексная защита от всех типов угроз для мобильных устройств под управлением Android OS 5.0 — 16, а также телевизоров, медиапроигрывателей и игровых консолей на платформе Android TV 5.0+. Продукт действует бесплатно в течение 14 дней, после чего необходимо приобрести коммерческую лицензию на 1 год или больше. "
+      "description": "Комплексная защита от всех типов угроз для мобильных устройств под управлением Android OS 5.0 — 16, а также телевизоров, медиапроигрывателей и игровых консолей на платформе Android TV 5.0+. Продукт действует бесплатно в течение 14 дней, после чего необходимо приобрести коммерческую лицензию на 1 год или больше. ",
+      "apkLabel": "Dr.Web"
     },
     {
       "releases": {
@@ -408,7 +442,8 @@
       "description": "Без перепрошивки. Нативная скорость. До 120 FPS.\niDroid запускает iOS на телефоне с Android как обычное приложение, а сам Android остаётся прежним: откройте его, и меньше чем через минуту настоящая iOS загрузится до экрана «Домой».",
       "sourceCodeUrl": "https://github.com/tiann/iDroid",
       "packageName": "dev.idroid.panel",
-      "versionDate": "2026-12-29"
+      "versionDate": "2026-12-29",
+      "apkLabel": "iDroid"
     },
     {
       "releases": {
@@ -427,7 +462,8 @@
         "Внесли точечные правки в код. Так основные функции работают ещё стабильнее."
       ],
       "description": "Общение, бесплатные звонки, мессенджер и чат, музыка и видео, игры и мини-приложения для любых задач, десятки миллионов людей и безграничные возможности для развлечений, бизнеса и обмена новостями из любой точки мира.",
-      "homepageUrl": "https://vk.ru/"
+      "homepageUrl": "https://vk.ru/",
+      "apkLabel": "VK"
     }
   ]
 }
